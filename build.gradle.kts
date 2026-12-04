@@ -51,13 +51,11 @@ dependencies {
     runtimeOnly("io.jsonwebtoken:jjwt-jackson:0.13.0")
 
     // Testcontainers for integration testing with real containers spun up
-    testImplementation("org.testcontainers:r2dbc:1.21.4")
-    testImplementation("org.testcontainers:testcontainers:2.0.5")
+    // Versions are managed by the Spring Boot BOM
     testImplementation("org.springframework.boot:spring-boot-testcontainers")
-    testImplementation("org.testcontainers:testcontainers-postgresql:2.0.5")
-
-    testImplementation("org.junit.jupiter:junit-jupiter:5.8.1")
-    testImplementation("org.testcontainers:testcontainers-junit-jupiter:2.0.5")
+    testImplementation("org.testcontainers:testcontainers-junit-jupiter")
+    testImplementation("org.testcontainers:testcontainers-postgresql")
+    testImplementation("org.testcontainers:testcontainers-r2dbc")
 }
 
 kotlin {
